@@ -1,1 +1,1 @@
-Welcome to the scorefall wiki!
+Welcome to the ScoreFall wiki!
