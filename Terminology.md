@@ -1,0 +1,32 @@
+# List of Terms & Definitions
+
+## Structure
+* _Score_ - A document that contains musical notation.
+* _Ensemble_ - List of all of the instruments / voices in the score.
+* _Part_ - A singular instrument's / voice's melodic or harmonic line.
+* _Section_ - What is commonly known as a "system" by musicians.  A way to group similar instruments with curly brackets.
+* _Subsection_ - A section might be "low brass", and a subsection might be "trombones" with parts 1-3.
+
+## Notation
+* _Pitch_ - How high or low a note is.  A specific herz starting at C0=16.35, ending at B8=7902.13.  C4 is middle C.  Pitches in the first octave are C0, C#0/Cb0, D0, D#0/Eb0, E0, F0, F#0/Gb0, G0, G#0/Ab0, A0, A#0/Bb0, B0.  There are an additional 12 pitches not listed between these pitches called quartertones.  In total, each octave has 24 pitches.
+* _Value_ - Duration of a note (https://en.wikipedia.org/wiki/Note_value)
+* _Note_ - A sound with a value
+* _Octave_ - An octave starts at C.  There are 9 octaves: 0-8.
+* _Interval_ - Difference between two pitches.  This is what gives music a characteristic happy, sad or neutral sound.
+* _Chord_ - At least 2 pitches played at the same time (this is slightly different than typical music definition which requires at least three notes to be a chord).
+* _Triad_ - 3 pitches played at the same time.  Common in western music written after the renaissance.
+* _Quarter Step_ - (AKA Quarter-tone) This is generally the smallest interval in all music (f(n) = f(0) * (2^1/24)^n).
+* _Half Step_ - (AKA Semitone) This is generally the smallest interval in western music (f(n) = f(0) * (2^1/12)^n).  It is composed of two quartertones.
+* _Whole Step_ - (AKA Whole tone) Two half steps.
+* _Consonant_ - A chord that invokes a feeling of stability.
+* _Dissonant_ - A chord that invokes a feeling of conflict.
+* _Assonant_ - A chord that's neither consonant nor dissonant.
+* _Augmented_ - A bigger interval
+* _Diminished_ - A smaller interval
+* _Major_ - A happy sounding chord.
+* _Minor_ - A sad sounding chord. 
+* _Augmented Triad_ - A surprised sounding triad.
+* _Diminished Triad_ - An angry / threatening sounding triad.
+* _Tritone - The "Devil's Interval": either a Diminished 5th or and Augmented 4th.  Exactly half an octave.  Sometimes called the most dissonant interval.
+* _P8_ - "Perfect 8th" An interval that spans an octave.
+* 
