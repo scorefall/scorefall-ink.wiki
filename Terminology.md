@@ -9,17 +9,21 @@
 
 ## Notation
 * _Pitch_ - How high or low a note is.  A specific herz starting at C0=16.35, ending at B8=7902.13.  C4 is middle C.  Pitches in the first octave are C0, C#0/Cb0, D0, D#0/Eb0, E0, F0, F#0/Gb0, G0, G#0/Ab0, A0, A#0/Bb0, B0.  There are an additional 12 pitches not listed between these pitches called quartertones.  In total, each octave has 24 pitches.
-* _Value_ - Duration of a note (https://en.wikipedia.org/wiki/Note_value)
+* _Value_ - Duration of a note / how long it's played (https://en.wikipedia.org/wiki/Note_value)
 * _Note_ - A sound with a value
 * _Octave_ - An octave starts at C.  There are 9 octaves: 0-8.
+* _Pitch Class_ - Which note in an octave (for instance C0 and C4 have the same pitch class: C).  In general there's 24 pitch classes.
+* _Temperament_ - The way in which the different pitches in an octave are chosen.
+* _Equal Temperament_ - The octave is split equally into 24 notes (Modern Western, Middle Eastern music, etc.).
+* _Just Temperament_ - The octave is tuned to perfectly match the harmonics with 22 notes (Old Western, Indian music, etc.).
 * _Interval_ - Difference between two pitches.  This is what gives music a characteristic happy, sad or neutral sound.
 * _Chord_ - At least 2 pitches played at the same time (this is slightly different than typical music definition which requires at least three notes to be a chord).
 * _Triad_ - 3 pitches played at the same time.  Common in western music written after the renaissance.
 * _Quarter Step_ - (AKA Quarter-tone) This is generally the smallest interval in all music (f(n) = f(0) * (2^1/24)^n).
 * _Half Step_ - (AKA Semitone) This is generally the smallest interval in western music (f(n) = f(0) * (2^1/12)^n).  It is composed of two quartertones.
 * _Whole Step_ - (AKA Whole tone) Two half steps.
-* _Consonant_ - A chord that invokes a feeling of stability.
-* _Dissonant_ - A chord that invokes a feeling of conflict.
+* _Consonant_ - A chord that invokes a feeling of stability (Harmonic series emphasized).
+* _Dissonant_ - A chord that invokes a feeling of conflict (Harmonic series not emphasized).
 * _Assonant_ - A chord that's neither consonant nor dissonant.
 * _Augmented_ - A bigger interval
 * _Diminished_ - A smaller interval
