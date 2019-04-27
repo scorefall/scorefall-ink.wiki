@@ -43,17 +43,17 @@
 * _m3_ - "Minor Third": 3 half steps.
 * _n3_ - "Neutral Third": 3.5 half steps.
 * _M3_ - "Major Third": 4 half steps.
-* _TODO_ - ""
+* _m4_ - "Minor Fourth" (AKA: Supermajor Third): 4.5 half step.
 * _P4_ - "Perfect Fourth": 5 half steps.
 * _M4_ - "Major Fourth": 5.5 half steps.
 * _Tritone_ - The "Devil's Interval": either a Diminished 5th or and Augmented 4th.  Exactly half an octave.  The most dissonant interval. (6 half steps).
 * _m5_ - "Minor Fifth": 6.5 half steps.
 * _P5_ - "Perfect Fifth": 7 half steps.
-* _TODO_
+* _M5_ - "Major Fifth": 7.5 half steps.
 * _m6_ - "Minor Sixth": 8 half steps.
 * _n6_ - "Neutral Sixth": 8.5 half steps.
 * _M6_ - "Major Sixth": 9 half steps.
-* _TODO_
+* _TODO_ - "Supermajor sixth": 9.5 half steps.
 * _m7_ - "Minor Seventh": 10 half steps.
 * _n7_ - "Neutral Seventh": 10.5 half steps.
 * _M7_ - "Major Seventh": 11 half steps.
